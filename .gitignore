@@ -1,0 +1,18 @@
+# Key rings created when the app runs (contain your keys)
+storage/
+
+# Exported keys and messages
+*.pem
+*.pgp
+*.asc
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
